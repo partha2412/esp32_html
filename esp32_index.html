@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esp32</title>
+    <style>
+        body{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+        }
+        .container{
+            display: block;
+            width: 8%;
+        }
+        .controls{
+            padding: 8pc;
+            background-color: gray;
+            display: block;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+        }
+
+    </style>
+</head>
+<body>
+    Esp32 controll
+    <div class="container">
+        <div class="indecator_btn">
+            <button id="btn1">btn1</button>
+            <button id="btn2">btn2</button>
+            <button id="btn3">btn3</button>
+            <button id="btn4">btn4</button>
+
+        </div>
+        <div class="controls">
+            <input type="range" min="0" max="100" id="left_slider">
+            <input type="range" min="0" max="100" id="right_slider">
+        </div>
+    </div>
+    <script>
+
+    </script>
+</body>
+</html>
